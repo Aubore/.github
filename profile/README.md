@@ -2,7 +2,7 @@
   <img src="https://avatars.githubusercontent.com/u/329182949?v=4" width="110" alt="MC Creative Studio">
 </p>
 
-<h1 align="center">MC Creative Studio</h1>
+<h1 align="center">Aubore</h1>
 
 <p align="center">
   <em>Digital products, thoughtfully built.</em>
